@@ -9,7 +9,7 @@ This program processes a photo of a hand on paper and saves a rectified hand ima
 ### Before you start
 
 - Install Python.
-- Make sure the model files are present in the `models` folder: `sam_hq_vit_l.pth` and `hand_landmarker.task`. They are included in this repository.
+- Make sure the model files are present in the `models` folder: `sam_hq_vit_l.pth` and `hand_landmarker.task`.sam_hq_vit_l.pth can be find here https://huggingface.co/lkeab/hq-sam/tree/main
 - Using python environment is recomended, see https://www.w3schools.com/python/python_virtualenv.asp
 
 Open a terminal in the project folder and install the packages listed in `requirements.txt`:
