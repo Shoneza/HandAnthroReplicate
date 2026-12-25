@@ -1,0 +1,55 @@
+{
+  "input_image": "D:\\github\\HandAnthroReplicate\\images\\hand1.jpg",
+  "selected_hand_index": 0,
+  "detected_hand_count": 1,
+  "paper_segmentation_score": 0.9978883266448975,
+  "hand_segmentation_score": 0.9900633096694946,
+  "paper_corners_original_pixels": [
+    [
+      173.0,
+      148.0
+    ],
+    [
+      1338.0,
+      120.0
+    ],
+    [
+      1405.0,
+      1844.0
+    ],
+    [
+      148.0,
+      1826.0
+    ]
+  ],
+  "rectification_size_before_canonical_resize": [
+    1220,
+    1725
+  ],
+  "canonical_size_pixels": [
+    720,
+    1018
+  ],
+  "bg_size_mm": [
+    210.0,
+    297.0
+  ],
+  "canonical_scale_mm_per_pixel": {
+    "x": 0.2916666666666667,
+    "y": 0.2917485265225933
+  },
+  "canonical_scale_pixels_per_mm": {
+    "x": 3.4285714285714284,
+    "y": 3.4276094276094278
+  },
+  "contour_candidates": [
+    {
+      "contour_index": 1,
+      "approx_points": 4,
+      "area": 2060016.0,
+      "perimeter": 5902.700572252274
+    }
+  ],
+  "processing_seconds": 10.633,
+  "note": "The x/y scales are calculated independently from the configured canonical dimensions. Verify calibration experimentally before using them for reported anthropometric measurements."
+}
