@@ -1,7 +1,7 @@
 from pathlib import Path
 import torch
 import mediapipe as mp
-from segment_anything import sam_model_registry, SamPredictor
+from segment_anything_hq import SamPredictor, sam_model_registry
 from simple_lama_inpainting import SimpleLama
 
 def load_models(config):

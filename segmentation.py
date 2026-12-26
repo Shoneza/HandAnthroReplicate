@@ -1,5 +1,4 @@
 import numpy as np
-from seginw.segment_anything import predictor
 
 from adaptive_prompts import generate_adaptive_prompts
 
