@@ -8,10 +8,10 @@ This program processes a photo of a hand on paper and saves a rectified hand ima
 
 ### Before you start
 
-- Install Python 3.11.
+- Install Python 3.12.
 - Using python environment is recomended, see https://www.w3schools.com/python/python_virtualenv.asp
 - Make sure the model files are present in the `models` folder: `sam_hq_vit_l.pth` and `hand_landmarker.task`.sam_hq_vit_l.pth can be find here https://huggingface.co/lkeab/hq-sam/tree/main
-- python torch is requried for this project. Following instructions here to install it properly. See https://pytorch.org/get-started/locally/
+
 
 Open a terminal in the project folder and install the packages listed in `requirements.txt`:
 
@@ -22,7 +22,7 @@ python -m pip install -r requirements.txt
 If you prefer to keep the project packages separate from other Python projects, create and activate a virtual environment first:
 
 ```powershell
-py -3.11 -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 ```
